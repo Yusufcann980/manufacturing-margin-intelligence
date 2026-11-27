@@ -1,4 +1,4 @@
-# Company P&L 2025 — FP&A BI Dashboard
+# Manufacturing Margin Intelligence — FP&A P&L, Ratio Model & BI Dashboard
 
 An end-to-end **financial planning & analysis (FP&A)** project that follows one dataset
 through the full analytical chain: from a transaction-level fact table, to a structured
